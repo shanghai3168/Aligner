@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>支持 — Aligner</title>
+  <meta name="description" content="Aligner 支持信息、系统要求、权限说明、快捷键和联系邮箱。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="layout site-header__bar">
+      <a class="brand" href="index.html"><span class="brand-mark">A</span><span>Aligner</span></a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="support.html" aria-current="page">支持</a>
+        <a href="support-en.html">English Support</a>
+        <a href="privacy-zh.html">隐私政策</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="prose">
+    <div class="layout">
+      <article class="card">
+        <h1>支持</h1>
+        <p><strong>当前准备版本：</strong>0.1.1 (Build 20260620.0136)</p>
+        <p><strong>系统要求：</strong>macOS 26.0 或更高版本</p>
+
+        <h2>联系</h2>
+        <p>Email: <a href="mailto:shanghai3168@gmail.com">shanghai3168@gmail.com</a></p>
+        <p>发邮件时请说明 macOS 版本、Aligner 版本号、触发路径和你看到的问题。我们通常会在几个工作日内回复。</p>
+
+        <h2>默认快捷键</h2>
+        <ul>
+          <li><kbd>Option</kbd> + <kbd>Tab</kbd> — 打开 Quick Switch。</li>
+          <li><kbd>Esc</kbd> — 关闭 Quick Switch，不切换窗口。</li>
+          <li><kbd>Enter</kbd> — 激活当前高亮窗口。</li>
+        </ul>
+
+        <h2>权限说明</h2>
+        <ul>
+          <li><strong>Accessibility：</strong>用于读取可切换窗口、聚焦目标窗口并执行窗口激活。</li>
+          <li><strong>Screen Recording：</strong>用于在 Quick Switch 中生成窗口缩略图；未授权时，Aligner 会使用降级缩略图。</li>
+        </ul>
+        <p>这些能力用于本机窗口管理。Aligner 不会把窗口标题、缩略图或屏幕内容上传到开发者服务器。</p>
+
+        <h2>常见问题</h2>
+        <h3>为什么需要 Accessibility 权限？</h3>
+        <p>窗口管理工具需要知道哪些窗口可以被切换，并在你选择窗口后把焦点交给目标窗口。没有该权限时，Quick Switch 主流程无法可靠工作。</p>
+
+        <h3>为什么需要 Screen Recording 权限？</h3>
+        <p>该权限用于获取窗口缩略图，帮助你通过画面识别目标窗口。如果你不授权，Aligner 仍可显示 App 身份和窗口标题等降级信息。</p>
+
+        <h3>Aligner 会上传我的窗口截图吗？</h3>
+        <p>不会。窗口缩略图在本机处理，用于当前 Quick Switch 体验。</p>
+
+        <h3>Mac App Store 什么时候可用？</h3>
+        <p>Aligner 正在准备上架资料和合规版本。正式可用时间以 App Store 页面为准。</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="layout">
+      <p><a href="mailto:shanghai3168@gmail.com">shanghai3168@gmail.com</a> · <a href="privacy-zh.html">隐私政策</a></p>
+      <p>© 2026 Aligner · Hainan Wanxing Technology Co., Ltd. (海南万幸科技有限公司)</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Aligner</title>
+  <meta name="description" content="Aligner support, system requirements, permissions, shortcuts, and contact email.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="layout site-header__bar">
+      <a class="brand" href="index.html"><span class="brand-mark">A</span><span>Aligner</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="support-en.html" aria-current="page">Support</a>
+        <a href="support.html">中文支持</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="prose">
+    <div class="layout">
+      <article class="card">
+        <h1>Support</h1>
+        <p><strong>Current preparation version:</strong> 0.1.1 (Build 20260620.0136)</p>
+        <p><strong>System requirement:</strong> macOS 26.0 or later</p>
+
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:shanghai3168@gmail.com">shanghai3168@gmail.com</a></p>
+        <p>When contacting support, please include your macOS version, Aligner version, what you tried, and what happened.</p>
+
+        <h2>Default shortcuts</h2>
+        <ul>
+          <li><kbd>Option</kbd> + <kbd>Tab</kbd> — Open Quick Switch.</li>
+          <li><kbd>Esc</kbd> — Close Quick Switch without switching windows.</li>
+          <li><kbd>Enter</kbd> — Activate the highlighted window.</li>
+        </ul>
+
+        <h2>Permissions</h2>
+        <ul>
+          <li><strong>Accessibility:</strong> used to inspect switchable windows, focus the selected window, and perform window activation.</li>
+          <li><strong>Screen Recording:</strong> used to generate local window thumbnails in Quick Switch. If denied, Aligner uses fallback thumbnails.</li>
+        </ul>
+        <p>These permissions support local window management. Aligner does not upload window titles, thumbnails, or screen contents to developer servers.</p>
+
+        <h2>FAQ</h2>
+        <h3>Why does Aligner need Accessibility?</h3>
+        <p>Aligner needs to know which windows can be switched to and needs to activate the target window after you choose it.</p>
+
+        <h3>Why does Aligner need Screen Recording?</h3>
+        <p>Screen Recording is used to render local window thumbnails so you can recognize windows visually. Without it, Aligner can still show app identity and window titles as fallback information.</p>
+
+        <h3>Does Aligner upload screenshots of my windows?</h3>
+        <p>No. Window thumbnails are processed on your Mac for the current Quick Switch experience.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="layout">
+      <p><a href="mailto:shanghai3168@gmail.com">shanghai3168@gmail.com</a> · <a href="privacy.html">Privacy Policy</a></p>
+      <p>© 2026 Aligner · Hainan Wanxing Technology Co., Ltd. (海南万幸科技有限公司)</p>
+    </div>
+  </footer>
+</body>
+</html>
